@@ -1,4 +1,4 @@
-public class Animal {
+public class AnimalClass {
     String name;
     String breed;
     String color;
@@ -20,7 +20,7 @@ public class Animal {
     }
 
     public static void main(String args[]){
-        Animal dog = new Animal();
+        AnimalClass dog = new AnimalClass();
         dog.Animal_Appearance("Tommy","husky","Black and White");
         dog.display();
         dog.bark();
